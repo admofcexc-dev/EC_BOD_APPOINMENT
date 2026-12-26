@@ -1,8 +1,12 @@
 import React from 'react'
+import InvitationNavbar from './components/navbar'
 
 const page = () => {
   return (
-    <div>page</div>
+    <div>
+      
+      <InvitationNavbar></InvitationNavbar>
+    </div>
   )
 }
 
