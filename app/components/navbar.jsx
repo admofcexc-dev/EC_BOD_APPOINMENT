@@ -7,15 +7,15 @@ import { usePathname } from "next/navigation";
 const menuItems = [
   {
     title: "EC Invitation Letter",
-    href: "/ec-invitation",
+    href: "/EC_Letter",
   },
   {
     title: "Board Invitation Letter",
-    href: "/board-invitation",
+    href: "/BoD",
   },
   {
     title: "Appointment Letter",
-    href: "/appointment",
+    href: "/Appoinment",
   },
 ];
 
